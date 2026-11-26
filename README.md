@@ -25,13 +25,17 @@ I enjoy building interactive experiences, exploring new technologies, and solvin
 ### DevOps
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### 📊 GitHub Stats
+### PS
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=yeowon)](https://solved.ac/yeowon)
+
+![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Ziblon)
+
+### GitHub Stats
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Sperodd&show_icons=true&theme=algolia)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Sperodd&layout=compact&theme=algolia)
 
----
 
 ### 🚀 Currently Exploring
 
