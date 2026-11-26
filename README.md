@@ -1,49 +1,63 @@
-# 👨‍💻 Game Developer & Software Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0d1117,50:1e2a4a,100:7AA2F7&text=Sperodd&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
-Interested in **Game Development, Backend Engineering, and Software Development.**
+<div align="center">
 
-I enjoy building interactive experiences, exploring new technologies, and solving challenging problems.
+<a href="https://github.com/Sperodd">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&lines=Game+Developer+%26+Software+Engineer;Game+Dev+%C2%B7+Backend+%C2%B7+Algorithms+%C2%B7+ML" alt="Typing SVG" />
+</a>
 
-### Languages
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+인터랙티브한 경험을 만들고, 새로운 기술을 탐구하며, 어려운 문제를 푸는 것을 좋아합니다.
 
-### Frameworks & Engines
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+<a href="https://solved.ac/yeowon"><img src="https://img.shields.io/badge/solved.ac-yeowon-7AA2F7?style=flat-square" /></a>
+<a href="https://codeforces.com/profile/Ziblon"><img src="https://img.shields.io/badge/Codeforces-Ziblon-7AA2F7?style=flat-square&logo=codeforces&logoColor=white" /></a>
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+</div>
 
-### DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<br/>
 
-### PS
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=yeowon)](https://solved.ac/yeowon)
+### Stack
 
-![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Ziblon)
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cs,java,py,js" height="32" /> |
+| **Engine · Framework** | <img src="https://skillicons.dev/icons?i=unity,pytorch,vue,express" height="32" /> |
+| **Backend · Database** | <img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb" height="32" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker" height="32" /> |
 
-### GitHub Stats
+<br/>
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Sperodd&show_icons=true&theme=algolia)
+### Focus
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Sperodd&layout=compact&theme=algolia)
+- **Game Development** — Unity로 다양한 게임 만들기
+- **Backend** — 서버 구조와 데이터베이스 설계
+- **Algorithms** — 백준 · Codeforces 문제 풀이
+- **Machine Learning** — PyTorch 기반 딥러닝
 
+<br/>
 
-### 🚀 Currently Exploring
+### Problem Solving
 
-- 🎮 Unity Game Development
-- ⚙️ Backend Architecture & Database Design
-- 🧠 Algorithms & Problem Solving
-- 🤖 Machine learning & Deep learning
+<p align="center">
+  <a href="https://solved.ac/yeowon"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yeowon" height="180" /></a>
+  <a href="https://codeforces.com/profile/Ziblon"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=Ziblon&theme=dark" height="180" /></a>
+</p>
 
+<br/>
+
+### GitHub
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Sperodd&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&bg_color=0d1117&title_color=7AA2F7&text_color=c0caf5&icon_color=7AA2F7&ring_color=7AA2F7" height="140" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sperodd&layout=compact&hide_border=true&hide_title=true&bg_color=0d1117&title_color=7AA2F7&text_color=c0caf5" height="140" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sperodd&hide_border=true&background=0d1117&stroke=1e2a4a&ring=7AA2F7&fire=7AA2F7&currStreakNum=ffffff&currStreakLabel=7AA2F7&sideNums=ffffff&sideLabels=c0caf5&dates=8b949e" />
+</p>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7AA2F7,50:1e2a4a,100:0d1117" width="100%" />
 <!--
 **Sperodd/Sperodd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
